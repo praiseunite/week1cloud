@@ -1,0 +1,70 @@
+.value-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+}
+
+.value-card {
+  padding: 4rem;
+  border-radius: 24px;
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  transition: var(--transition-smooth);
+}
+
+.value-card.talent {
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.5) 0%, rgba(30, 41, 59, 0.5) 100%);
+}
+
+.value-card.organization {
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.05) 0%, rgba(15, 23, 42, 0.5) 100%);
+  border-color: rgba(37, 99, 235, 0.2);
+}
+
+.value-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--secondary);
+}
+
+.value-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+}
+
+.value-description {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.value-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.value-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.value-list li::before {
+  content: '✓';
+  color: var(--secondary);
+  font-weight: bold;
+}
+
+@media (max-width: 992px) {
+  .value-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .value-card {
+    padding: 2.5rem;
+  }
+}
